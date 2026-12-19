@@ -1,0 +1,53 @@
+---
+########## GENERAL SETTINGS ######################################################
+name: tydom2mqtt
+# Must match a tag of the image below: publish the image (git tag on
+# eoras/tydom2mqtt) BEFORE bumping this, or the update fails to install.
+version: 4.1.0
+slug: tydom2mqtt
+description: Delta Dore Tydom to MQTT bridge, kept working with the current firmwares.
+url: https://github.com/eoras/tydom2mqtt
+image: ghcr.io/eoras/tydom2mqtt
+# 32-bit architectures (armhf, armv7, i386) are deprecated by Home Assistant.
+arch:
+  - aarch64
+  - amd64
+services:
+  - mqtt:need
+
+########## DEFAULT OPTIONS #######################################################
+options:
+  TYDOM_MAC: 001A25XXXXXX
+  TYDOM_IP: 192.168.1.XXX
+  TYDOM_ALARM_HOME_ZONE: 1
+  TYDOM_ALARM_NIGHT_ZONE: 2
+  TYDOM_POLLING_INTERVAL: 300
+  MQTT_HOST: core-mosquitto
+  MQTT_USER: ""
+  MQTT_PASSWORD: ""
+  MQTT_PORT: 1883
+  MQTT_SSL: false
+  LOG_LEVEL: INFO
+
+########## OPTIONS SCHEMA ########################################################
+schema:
+  LOG_LEVEL: list(DEBUG|INFO|WARNING|ERROR)?
+  TYDOM_MAC: match(^001A25.*$)
+  TYDOM_IP: str?
+  TYDOM_ALARM_PIN: password?
+  TYDOM_ALARM_HOME_ZONE: int?
+  TYDOM_ALARM_NIGHT_ZONE: int?
+  TYDOM_POLLING_INTERVAL: int?
+  TYDOM_PAIRING_TIMEOUT: int?
+  THERMOSTAT_CUSTOM_PRESETS: str?
+  THERMOSTAT_COOL_MODE_TEMP_DEFAULT: int?
+  THERMOSTAT_HEAT_MODE_TEMP_DEFAULT: int?
+  HEALTH_ENABLED: bool?
+  HEALTH_PORT: port?
+  MQTT_HOST: str?
+  MQTT_USER: str?
+  MQTT_PASSWORD: password?
+  MQTT_PORT: port?
+  MQTT_SSL: bool?
+  DELTADORE_LOGIN: str?
+  DELTADORE_PASSWORD: password?

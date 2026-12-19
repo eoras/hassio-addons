@@ -1,0 +1,76 @@
+---
+
+configuration:
+  TYDOM_MAC:
+    name: Adresse MAC du Tydom
+    description: Adresse MAC du Tydom (commence par 001A25...)
+  TYDOM_IP:
+    name: Adresse IP du Tydom
+    description: "Adresse IP du Tydom sur votre réseau local. Renseignez-la pour
+      une connexion locale, sans mot de passe à saisir : l'appairage se fait en
+      appuyant une fois sur le bouton du Tydom au premier démarrage. Laissez
+      vide pour passer par le relais Delta Dore (mediation.tydom.com), qui
+      nécessite alors un compte Delta Dore."
+  TYDOM_PAIRING_TIMEOUT:
+    name: Délai d'appairage
+    description: Temps d'attente de l'appui sur le bouton du Tydom au démarrage,
+      en secondes (optionnel, 180 par défaut)
+  TYDOM_ALARM_PIN:
+    name: Code de l'alarme du Tydom
+    description: Code de l'alarme du Tydom (optionnel)
+  TYDOM_ALARM_HOME_ZONE:
+    name: Zone maison pour l'alarme du Tydom
+    description: Zone maison pour l'alarme du Tydom (optionnel)
+  TYDOM_ALARM_NIGHT_ZONE:
+    name: Zone nuit pour l'alarme du Tydom
+    description: Zone nuit pour l'alarme du Tydom (optionnel)
+  TYDOM_POLLING_INTERVAL:
+    name: Intervalle d'interrogation
+    description: Intervalle d'interrogation des appareils qui l'exigent, comme
+      les Tywatt, en secondes (optionnel, 300 par défaut)
+  THERMOSTAT_CUSTOM_PRESETS:
+    name: Préréglages de thermostat
+    description: "Préréglages personnalisés pour les thermostats, au format
+      { 'preset': 'temp' }, par exemple { 'ECO': '17' } (optionnel)"
+  THERMOSTAT_COOL_MODE_TEMP_DEFAULT:
+    name: Température par défaut en refroidissement
+    description: Température appliquée au passage en mode refroidissement
+      (optionnel, 26 par défaut)
+  THERMOSTAT_HEAT_MODE_TEMP_DEFAULT:
+    name: Température par défaut en chauffage
+    description: Température appliquée au passage en mode chauffage (optionnel,
+      16 par défaut)
+  HEALTH_ENABLED:
+    name: Contrôle de santé activé ?
+    description: Active le point de contrôle de santé de l'add-on (optionnel,
+      activé par défaut)
+  HEALTH_PORT:
+    name: Port du contrôle de santé
+    description: Port d'écoute du contrôle de santé. À changer si le port est
+      déjà utilisé sur votre machine (optionnel, 8080 par défaut)
+  DELTADORE_LOGIN:
+    name: Identifiant du compte Delta Dore
+    description: Identifiant de votre compte Delta Dore. Nécessaire uniquement
+      pour une connexion par le relais, sans adresse IP locale
+  DELTADORE_PASSWORD:
+    name: Mot de passe du compte Delta Dore
+    description: Mot de passe de votre compte Delta Dore. Nécessaire uniquement
+      pour une connexion par le relais, sans adresse IP locale
+  MQTT_HOST:
+    name: Adresse du serveur MQTT
+    description: Adresse du serveur MQTT (optionnel, localhost par défaut)
+  MQTT_USER:
+    name: Nom d'utilisateur du serveur MQTT
+    description: Nom d'utilisateur du serveur MQTT (optionnel, uniquement si l'authentification est activée)
+  MQTT_PASSWORD:
+    name: Mot de passe du serveur MQTT
+    description: Mot de passe du serveur MQTT (optionnel, uniquement si l'authentification est activée)
+  MQTT_PORT:
+    name: Port du serveur MQTT
+    description: Port du serveur MQTT (optionnel, 1883 par défaut)
+  MQTT_SSL:
+    name: SSL activé sur le serveur MQTT ?
+    description: true si le SSL est activé sur le serveur MQTT (optionnel, par défaut false)
+  LOG_LEVEL:
+    name: Niveau de log
+    description: Niveau de log (optionnel, par défaut INFO)

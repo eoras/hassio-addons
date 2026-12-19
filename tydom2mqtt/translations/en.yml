@@ -1,0 +1,76 @@
+---
+
+configuration:
+  TYDOM_MAC:
+    name: Tydom MAC address
+    description: Tydom MAC address (starting with 001A25...)
+  TYDOM_IP:
+    name: Tydom IP address
+    description: "Tydom IP address on your local network. Set it for a local
+      connection, with no password to enter: pairing is done by pressing the
+      button on the hub once, at the first start. Leave it empty to go through
+      the Delta Dore relay (mediation.tydom.com), which then requires a Delta
+      Dore account."
+  TYDOM_PAIRING_TIMEOUT:
+    name: Pairing timeout
+    description: How long to wait for the hub's button at startup, in seconds
+      (optional, 180 by default)
+  TYDOM_ALARM_PIN:
+    name: Tydom alarm pin
+    description: Tydom alarm pin (optional)
+  TYDOM_ALARM_HOME_ZONE:
+    name: Tydom alarm home zone
+    description: Tydom alarm home zone (optional)
+  TYDOM_ALARM_NIGHT_ZONE:
+    name: Tydom alarm night zone
+    description: Tydom night home zone (optional)
+  TYDOM_POLLING_INTERVAL:
+    name: Polling interval
+    description: How often devices that need polling, such as Tywatt, are
+      queried, in seconds (optional, 300 by default)
+  THERMOSTAT_CUSTOM_PRESETS:
+    name: Thermostat presets
+    description: "Custom presets for thermostats, as { 'preset': 'temp' }, for
+      example { 'ECO': '17' } (optional)"
+  THERMOSTAT_COOL_MODE_TEMP_DEFAULT:
+    name: Default cooling temperature
+    description: Temperature applied when switching to cooling mode (optional,
+      26 by default)
+  THERMOSTAT_HEAT_MODE_TEMP_DEFAULT:
+    name: Default heating temperature
+    description: Temperature applied when switching to heating mode (optional,
+      16 by default)
+  HEALTH_ENABLED:
+    name: Health check enabled?
+    description: Enables the add-on's health check endpoint (optional, enabled
+      by default)
+  HEALTH_PORT:
+    name: Health check port
+    description: Port the health check listens on. Change it if that port is
+      already taken on your machine (optional, 8080 by default)
+  DELTADORE_LOGIN:
+    name: Delta Dore account login
+    description: Your Delta Dore account login. Only needed for a relayed
+      connection, without a local IP address
+  DELTADORE_PASSWORD:
+    name: Delta Dore account password
+    description: Your Delta Dore account password. Only needed for a relayed
+      connection, without a local IP address
+  MQTT_HOST:
+    name: Mqtt host
+    description: Mqtt host (optional, localhost by default)
+  MQTT_USER:
+    name: Mqtt user name
+    description: Mqtt user name (optional, only when authentication is enabled)
+  MQTT_PASSWORD:
+    name: Mqtt password
+    description: Mqtt password (optional, only when authentication is enabled)
+  MQTT_PORT:
+    name: Mqtt port
+    description: Mqtt port (optional, 1883 by default)
+  MQTT_SSL:
+    name: Mqtt SSL enabled?
+    description: Is SSL enabled othe MQTT broker? (optional, by default false)
+  LOG_LEVEL:
+    name: Log level
+    description: Log level (optional, by default INFO)
