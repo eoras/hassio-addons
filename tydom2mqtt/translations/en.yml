@@ -45,14 +45,6 @@ configuration:
     name: Default heating temperature
     description: Temperature applied when switching to heating mode (optional,
       16 by default)
-  HEALTH_ENABLED:
-    name: Health check enabled?
-    description: Enables the add-on's health check endpoint (optional, enabled
-      by default)
-  HEALTH_PORT:
-    name: Health check port
-    description: Port the health check listens on. Change it if that port is
-      already taken on your machine (optional, 8080 by default)
   DELTADORE_LOGIN:
     name: Delta Dore account login
     description: Your Delta Dore account login. Only needed for a relayed
@@ -62,20 +54,22 @@ configuration:
     description: Your Delta Dore account password. Only needed for a relayed
       connection, without a local IP address
   MQTT_HOST:
-    name: Mqtt host
-    description: Mqtt host (optional, localhost by default)
+    name: MQTT host
+    description: Leave empty to use the broker Home Assistant provides (the
+      Mosquitto broker app), with nothing else to enter. Only set it to use
+      another broker; the MQTT fields below then apply.
   MQTT_USER:
-    name: Mqtt user name
-    description: Mqtt user name (optional, only when authentication is enabled)
+    name: MQTT user name
+    description: Only used when MQTT host is set
   MQTT_PASSWORD:
-    name: Mqtt password
-    description: Mqtt password (optional, only when authentication is enabled)
+    name: MQTT password
+    description: Only used when MQTT host is set
   MQTT_PORT:
-    name: Mqtt port
-    description: Mqtt port (optional, 1883 by default)
+    name: MQTT port
+    description: Only used when MQTT host is set (1883 by default)
   MQTT_SSL:
-    name: Mqtt SSL enabled?
-    description: Is SSL enabled othe MQTT broker? (optional, by default false)
+    name: MQTT SSL enabled?
+    description: Only used when MQTT host is set (off by default)
   LOG_LEVEL:
     name: Log level
     description: Log level (optional, by default INFO)

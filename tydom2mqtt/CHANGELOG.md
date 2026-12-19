@@ -1,5 +1,29 @@
 # Changelog
 
+## 4.1.2
+
+- :star: The MQTT broker is now set up automatically: with the Mosquitto
+  broker app installed, leave the MQTT options empty, Home Assistant hands
+  its address and credentials to the app. Options you already filled in
+  keep working and take precedence
+- :star: The **Watchdog** now also restarts the app when it is stuck (Tydom
+  or MQTT lost for too long), not only when it crashes
+- :fire: The health check is always on, so the app no longer stays stuck in
+  `startup`. The `HEALTH_ENABLED` and `HEALTH_PORT` options are gone (the
+  port lives in the app's own network and cannot clash); Home Assistant may
+  warn once about these old options, which is harmless
+- :memo: New **Documentation** tab, with every option explained
+- :fire: If the Mosquitto broker is not ready yet when the app starts (for
+  example while Home Assistant restarts), the app keeps retrying instead of
+  running without MQTT
+- :fire: A command sent while the Tydom connection is being re-established
+  is dropped with a clear warning
+- :lock: The alarm PIN is no longer written to the log when an alarm
+  command fails
+- :lock: The gateway password fetched from your Delta Dore account is no
+  longer written to the log in DEBUG mode
+- Clearer error logs (with tracebacks) and a code cleanup
+
 ## 4.1.1
 
 - :star: New optional `TYDOM_PASSWORD` option, for hubs whose button never
