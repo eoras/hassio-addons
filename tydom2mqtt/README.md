@@ -19,6 +19,10 @@ alarm, heating…) show up in Home Assistant through MQTT discovery.
    the hub hands out is stored, the button is not needed again.
 6. The log shows `Connected to tydom`, then your devices.
 
+If the log keeps saying `Hub still locked` although you pressed the button
+(some hubs, like the Tywell Pro, no longer open their pairing window), enter
+the hub's local password in `TYDOM_PASSWORD` and restart the app.
+
 Without `TYDOM_IP`, the app goes through the Delta Dore cloud relay
 (`mediation.tydom.com`) and then needs `DELTADORE_LOGIN` and
 `DELTADORE_PASSWORD`.

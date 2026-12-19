@@ -3,7 +3,7 @@
 name: tydom2mqtt
 # Must match a tag of the image below: publish the image (git tag on
 # eoras/tydom2mqtt) BEFORE bumping this, or the update fails to install.
-version: 4.1.0
+version: 4.1.1
 slug: tydom2mqtt
 description: Delta Dore Tydom to MQTT bridge, kept working with the current firmwares.
 url: https://github.com/eoras/tydom2mqtt
@@ -34,6 +34,7 @@ schema:
   LOG_LEVEL: list(DEBUG|INFO|WARNING|ERROR)?
   TYDOM_MAC: match(^001A25.*$)
   TYDOM_IP: str?
+  TYDOM_PASSWORD: password?
   TYDOM_ALARM_PIN: password?
   TYDOM_ALARM_HOME_ZONE: int?
   TYDOM_ALARM_NIGHT_ZONE: int?

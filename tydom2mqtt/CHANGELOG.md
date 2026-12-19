@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.1.1
+
+- :star: New optional `TYDOM_PASSWORD` option, for hubs whose button never
+  opens the pairing window (seen on a Tywell Pro with the December 2026
+  firmware: the log keeps saying `Hub still locked`). Leave it empty
+  otherwise, pairing with the button works as before.
+
 ## 4.1.0
 
 First release from [eoras/tydom2mqtt](https://github.com/eoras/tydom2mqtt),

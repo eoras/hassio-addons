@@ -11,6 +11,12 @@ configuration:
       appuyant une fois sur le bouton du Tydom au premier démarrage. Laissez
       vide pour passer par le relais Delta Dore (mediation.tydom.com), qui
       nécessite alors un compte Delta Dore."
+  TYDOM_PASSWORD:
+    name: Mot de passe local du Tydom
+    description: "À laisser vide en temps normal : l'appairage par le bouton
+      du Tydom s'en charge. À renseigner seulement si le journal répète « Hub
+      still locked » malgré l'appui sur le bouton. Ce n'est pas le mot de
+      passe du compte Delta Dore."
   TYDOM_PAIRING_TIMEOUT:
     name: Délai d'appairage
     description: Temps d'attente de l'appui sur le bouton du Tydom au démarrage,

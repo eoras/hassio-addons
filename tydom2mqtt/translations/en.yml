@@ -11,6 +11,11 @@ configuration:
       button on the hub once, at the first start. Leave it empty to go through
       the Delta Dore relay (mediation.tydom.com), which then requires a Delta
       Dore account."
+  TYDOM_PASSWORD:
+    name: Tydom local password
+    description: Leave empty normally, pairing with the hub's button handles
+      it. Only set it if the log keeps saying "Hub still locked" although
+      the button was pressed. This is not your Delta Dore account password.
   TYDOM_PAIRING_TIMEOUT:
     name: Pairing timeout
     description: How long to wait for the hub's button at startup, in seconds
